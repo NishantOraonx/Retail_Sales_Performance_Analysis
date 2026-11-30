@@ -1,0 +1,16 @@
+# Temporary and local files
+~$*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Power BI temporary/backup files
+*.pbix.autorecover
+*.pbit.autorecover
